@@ -1,0 +1,24 @@
+CARA MENAMBAHKAN MUSIK
+
+1. Masukkan file MP3 yang legal untuk digunakan ke folder sesuai nama band:
+   audio/dongker/
+   audio/morfem/
+   audio/rumahsakit/
+   audio/theadams/
+
+2. Nama file harus mengikuti judul lagu pada halaman, menggunakan huruf kecil,
+   tanpa tanda baca, dan spasi diganti tanda hubung.
+
+CONTOH:
+Dongker - Bagikan Sakitmu  -> audio/dongker/bagikan-sakitmu.mp3
+Morfem - 180 Derajat       -> audio/morfem/180-derajat.mp3
+Rumahsakit - Pop Kinetik   -> audio/rumahsakit/pop-kinetik.mp3
+The Adams - Halo Beni      -> audio/theadams/halo-beni.mp3
+
+3. Jangan mengubah nama folder. Jika file tidak ada atau namanya berbeda,
+   pemutar akan menampilkan pemberitahuan bahwa audio belum ditemukan.
+
+4. Buka index.html di browser. Klik halaman band, lalu klik tombol
+   "Pilih lagu acak & putar". Audio akan diputar jika file MP3 tersedia.
+
+Gunakan rekaman yang kamu miliki atau yang penggunaannya diizinkan.

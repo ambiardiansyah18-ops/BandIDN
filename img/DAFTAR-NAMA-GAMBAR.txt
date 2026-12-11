@@ -1,0 +1,27 @@
+Taruh gambar di folder ini (img/) dengan nama persis seperti di bawah (format .jpg).
+
+Foto band (kotak di beranda):
+dongker.jpg
+morfem.jpg
+rumahsakit.jpg
+theadams.jpg
+
+Sampul album (di halaman tiap band):
+dongker-demo-2019.jpg  <- Demo 2019 (2019)
+dongker-honey-baby.jpg  <- Honey, Baby, EP (2021)
+dongker-collection-2019-2021.jpg  <- Collection 2019–2021, kompilasi (2022)
+dongker-ceriwis-necis.jpg  <- Ceriwis Necis (2024)
+dongker-i-dont-know-and-i-dongker.jpg  <- I Don’t Know and I Dongker, bersama Jason Ranti (2025)
+dongker-melankolia-radikal.jpg  <- Melankolia Radikal (2026)
+morfem-indonesia.jpg  <- Indonesia (2011)
+morfem-seka-ingusmu.jpg  <- Seka Ingusmu, mini album (2011)
+morfem-hey-makan-tuh-gitar.jpg  <- Hey, Makan Tuh Gitar! (2013)
+morfem-sneakerfuzz.jpg  <- Sneakerfuzz, mini album (2014)
+morfem-dramaturgi-underground.jpg  <- Dramaturgi Underground (2016)
+rumahsakit-rumahsakit.jpg  <- Rumahsakit (1998)
+rumahsakit-nol-derajat.jpg  <- Nol Derajat (2000)
+rumahsakit-1-2.jpg  <- 1+2 (2012)
+rumahsakit-imeless.jpg  <- +imeless (2015)
+theadams-the-adams.jpg  <- The Adams (2005)
+theadams-v2-05.jpg  <- V2.05 (2006)
+theadams-agterplaas.jpg  <- Agterplaas (2019)
